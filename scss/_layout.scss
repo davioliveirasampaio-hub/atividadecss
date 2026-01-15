@@ -1,0 +1,31 @@
+@use 'variaveis';
+
+.section {
+  padding-top: variaveis.$espaco-lg;
+  padding-bottom: variaveis.$espaco-lg;
+  text-align: center;
+
+  &--light {
+    background-color: variaveis.$cor-cinza;
+  }
+
+  &--dark {
+    background-color: variaveis.$cor-secundaria;
+    color: variaveis.$cor-clara;
+  }
+
+  &__title {
+    font-size: 2rem;
+    margin-bottom: variaveis.$espaco-md;
+
+    &--white {
+      color: variaveis.$cor-clara;
+    }
+  }
+
+  &__description {
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}

@@ -1,0 +1,126 @@
+@use 'variaveis';
+@use 'mixins';
+
+/* HEADER */
+.header {
+  @include mixins.container;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: variaveis.$espaco-md;
+  padding-bottom: variaveis.$espaco-md;
+
+  &__logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+
+    &--highlight {
+      color: variaveis.$cor-primaria;
+    }
+  }
+
+  &__list {
+    display: flex;
+    gap: variaveis.$espaco-md;
+  }
+
+  &__link {
+    font-weight: 500;
+
+    &:hover {
+      color: variaveis.$cor-primaria;
+    }
+  }
+}
+
+/* HERO */
+.hero {
+  background: linear-gradient(
+    135deg,
+    variaveis.$cor-primaria,
+    #4f46e5
+  );
+  color: variaveis.$cor-clara;
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+
+  &__container {
+    @include mixins.container;
+    text-align: center;
+  }
+
+  &__title {
+    font-size: 2.5rem;
+    margin-bottom: variaveis.$espaco-md;
+  }
+
+  &__text {
+    font-size: 1.1rem;
+  }
+}
+
+/* SERVIÇOS */
+.servicos__grid {
+  @include mixins.container;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: variaveis.$espaco-lg;
+}
+
+.card {
+  background-color: variaveis.$cor-clara;
+  padding: variaveis.$espaco-lg;
+  border-radius: 8px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+
+  &__title {
+    color: variaveis.$cor-primaria;
+    margin-bottom: variaveis.$espaco-sm;
+  }
+
+  &__text {
+    font-size: 0.95rem;
+  }
+}
+
+/* FORM */
+.form {
+  @include mixins.container;
+  display: flex;
+  flex-direction: column;
+  gap: variaveis.$espaco-md;
+
+  &__input,
+  &__textarea {
+    padding: variaveis.$espaco-md;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+  }
+
+  &__button {
+    background-color: variaveis.$cor-primaria;
+    color: variaveis.$cor-clara;
+    border: none;
+    padding: variaveis.$espaco-md;
+    border-radius: 6px;
+    cursor: pointer;
+
+    &:hover {
+      background-color: #4f46e5;
+    }
+  }
+}
+
+/* FOOTER */
+.footer {
+  background-color: variaveis.$cor-escura;
+  color: variaveis.$cor-clara;
+  text-align: center;
+  padding-top: variaveis.$espaco-md;
+  padding-bottom: variaveis.$espaco-md;
+
+  &__text {
+    font-size: 0.9rem;
+  }
+}
